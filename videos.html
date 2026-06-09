@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Video(Galeria) - Eladio World</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+    <style>
+        .contenedor-galeria {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .caja-video {
+            display: inline-block;
+            width: 45%;
+            margin: 15px;
+            background-color: #111111;
+            border: 2px solid #ff0000;
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        .caja-video p {
+            font-weight: bold;
+            color: #ff0000;
+            margin-top: 10px;
+        }
+
+        /* Cambiamos los estilos del reproductor para que se adapte al iframe de YouTube */
+        .video-player {
+            width: 100%;
+            height: 250px;
+            /* Le damos una altura fija clásica de estudiante */
+            background-color: #000000;
+            border: none;
+            /* Quitamos el borde gris por defecto del iframe */
+        }
+
+        @media (max-width: 600px) {
+            .caja-video {
+                width: 90%;
+            }
+
+            .video-player {
+                height: 180px;
+                /* Más pequeño en pantallas móviles */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Modo Leyenda: Eladio Carrion</h1>
+    </div>
+
+    <div class="navegacion">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biografia.html">Biografia</a></li>
+            <li><a href="discografia.html">Discografia</a></li>
+            <li><a href="videos.html">Video(Galeria)</a></li>
+            <li><a href="eventos.html">Evento</a></li>
+            <li><a href="Mercancia.html">Leyendas Shop</a></li>
+            <li><a href="Detras de camaras.html">Sauce King</a></li>
+            <li><a href="Colaboracione.html">Featurings</a></li>
+            <li><a href="Club de fans.html">Fan Club</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </div>
+
+    <div class="contenido">
+
+        <div class="texto-principal">
+            <h2>Galeria de Videos</h2>
+            <p style="text-align: center;">Disfruta de los videoclips oficiales, presentaciones en vivo y contenido
+                exclusivo directamente desde YouTube:</p>
+
+            <div class="contenedor-galeria">
+
+                <div class="caja-video">
+                    <iframe class="video-player" src="https://www.youtube.com/embed/SshZk9u4CDo"
+                        allowfullscreen></iframe>
+                    <p>Mbappé (Video Oficial)</p>
+                </div>
+
+                <div class="caja-video">
+                    <iframe class="video-player" src="https://www.youtube.com/embed/wXhThUzdfZg"
+                        allowfullscreen></iframe>
+                    <p>Coco Chanel ft. Bad Bunny (Video Oficial)</p>
+                </div>
+
+                <div class="caja-video">
+                    <iframe class="video-player" src="https://www.youtube.com/embed/z8g-Ym8_WvM"
+                        allowfullscreen></iframe>
+                    <p>TQMQA (Video Oficial)</p>
+                </div>
+
+                <div class="caja-video">
+                    <iframe class="video-player" src="https://www.youtube.com/embed/48S8S_S6Ncs"
+                        allowfullscreen></iframe>
+                    <p>BZRP Music Sessions #40 (En Vivo)</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <br>
+        <hr><br>
+
+        <div class="contenedor-secundario">
+            <h3>Navegar a otras secciones</h3>
+            <div class="menu-secundario">
+                <a href="index.html">Volver al Inicio</a>
+                <a href="biografia.html">Leer Biografia</a>
+                <a href="discografia.html">Ver Discografia</a>
+                <a href="eventos.html">Proximos Eventos</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>Página creada para el Fan Club Oficial - 2026</p>
+    </div>
+
+</body>
+
+</html>

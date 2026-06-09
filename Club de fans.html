@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>The Sauce - Eladio World</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+    <style>
+        .bloque-comunidad {
+            background-color: #111111;
+            border: 3px double #ff0000;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        .beneficios-lista {
+            margin: 20px 0;
+            padding-left: 25px;
+        }
+
+        .beneficios-lista li {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .beneficios-lista strong {
+            color: #ff0000;
+        }
+
+        /* Estilos del nuevo formulario de registro estilo principiante */
+        .caja-registro {
+            background-color: #000000;
+            border: 1px solid #ffffff;
+            padding: 25px;
+            text-align: left;
+            /* Alineado a la izquierda para los campos */
+            margin-top: 30px;
+        }
+
+        .caja-registro h3,
+        .caja-registro p {
+            text-align: center;
+            /* Títulos centrados */
+        }
+
+        .caja-registro h3 {
+            color: #ff0000;
+            margin-bottom: 10px;
+        }
+
+        .grupo-campo {
+            margin-bottom: 15px;
+        }
+
+        .grupo-campo label {
+            display: block;
+            color: #ff0000;
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .grupo-campo input[type="text"],
+        .grupo-campo input[type="email"],
+        .grupo-campo select {
+            width: 100%;
+            padding: 8px;
+            background-color: #111111;
+            color: #ffffff;
+            border: 1px solid #ff0000;
+            font-family: Arial, sans-serif;
+        }
+
+        .boton-enviar-registro {
+            display: block;
+            width: 100%;
+            background-color: #ff0000;
+            color: #000000;
+            padding: 12px;
+            font-weight: bold;
+            font-size: 16px;
+            border: 2px solid #ffffff;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        .boton-enviar-registro:hover {
+            background-color: #ffffff;
+            color: #ff0000;
+            border-color: #ff0000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Modo Leyenda: Eladio Carrion</h1>
+    </div>
+
+    <div class="navegacion">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biografia.html">Biografia</a></li>
+            <li><a href="discografia.html">Discografia</a></li>
+            <li><a href="videos.html">Video(Galeria)</a></li>
+            <li><a href="eventos.html">Evento</a></li>
+            <li><a href="Mercancia.html">Leyendas Shop</a></li>
+            <li><a href="Detras de camaras.html">Sauce King</a></li>
+            <li><a href="Colaboracione.html">Featurings</a></li>
+            <li><a href="Club de fans.html">Fan Club</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </div>
+
+    <div class="contenido">
+
+        <div class="texto-principal">
+            <h2>Comunidad Oficial: The Sauce</h2>
+            <p style="text-align: center;">Únete a la familia oficial de seguidores de Eladio Carrión y forma parte del
+                movimiento "Modo Leyenda".</p>
+
+            <div class="bloque-comunidad">
+                <h3 style="color: #ff0000; text-align: center; font-size: 22px;">¿Por qué unirte a The Sauce?</h3>
+                <p style="text-align: center; margin-top: 5px;">Al registrarte de forma gratuita, obtienes acceso
+                    inmediato a ventajas que ningún otro fan tiene:</p>
+
+                <ul class="beneficios-lista">
+                    <li><strong>01. Preventa Exclusiva:</strong> Recibe códigos de descuento y accesos antes que nadie
+                        para comprar boletos del "CORSA TOUR 2026".</li>
+                    <li><strong>02. Contenido VIP:</strong> Acceso a fotos inéditas, adelantos en audio de las próximas
+                        canciones y directos exclusivos desde el estudio.</li>
+                    <li><strong>03. Descuentos en Merch:</strong> Un 10% de rebaja automático en tu primera compra
+                        dento de nuestra sección "Leyendas Shop".</li>
+                    <li><strong>04. Sorteos Mensuales:</strong> Participa de forma directa en rifas para ganar posters
+                        autografiados, gorras y discos de vinilo oficiales.</li>
+                    <li><strong>05. Comunidad de WhatsApp:</strong> Acceso al enlace del grupo oficial de fans de tu
+                        país para organizar dinámicas el día del concierto.</li>
+                </ul>
+            </div>
+
+            <div class="caja-registro">
+                <h3>¿Listo para ponerte en Modo Leyenda?</h3>
+                <p>Completa tus datos aquí abajo para darte de alta inmediatamente en la base de datos oficial:</p>
+
+                <br>
+
+                <form action="#" method="post">
+                    <div class="grupo-campo">
+                        <label for="reg-nombre">Nombre de Usuario / Apodo:</label>
+                        <input type="text" id="reg-nombre" name="username" placeholder="Ej. SauceBoy94" required>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="reg-correo">Correo Electrónico:</label>
+                        <input type="email" id="reg-correo" name="email" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="reg-pais">Selecciona tu País:</label>
+                        <select id="reg-pais" name="country">
+                            <option value="PR">Puerto Rico</option>
+                            <option value="MX">México</option>
+                            <option value="ES">España</option>
+                            <option value="US">Estados Unidos</option>
+                            <option value="AR">Argentina</option>
+                            <option value="CH">Chile</option>
+                            <option value="OT">Otro País</option>
+                        </select>
+                    </div>
+
+                    <input type="submit" value="¡UNIRME A THE SAUCE NOW!" class="boton-enviar-registro">
+                </form>
+            </div>
+
+        </div>
+
+        <br>
+        <hr><br>
+
+        <div class="contenedor-secundario">
+            <h3>Enlaces Rápidos de la Comunidad</h3>
+            <div class="menu-secundario">
+                <a href="index.html">Volver al Inicio</a>
+                <a href="Mercancia.html">Ir a Leyendas Shop</a>
+                <a href="eventos.html">Ver Próximos Eventos</a>
+                <a href="Contacto.html">Escribir a Soporte</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>Página creada para el Fan Club Oficial - 2026</p>
+    </div>
+
+</body>
+
+</html>

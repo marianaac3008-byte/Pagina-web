@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Eladio World</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+    <style>
+        .contenedor-formulario {
+            background-color: #111111;
+            border: 2px solid #ff0000;
+            padding: 30px;
+            width: 70%;
+            margin: 20px auto;
+        }
+
+        /* Bloque de información corporativa de principiante */
+        .bloque-disquera {
+            background-color: #000000;
+            border: 2px dashed #ffffff;
+            padding: 20px;
+            width: 70%;
+            margin: 20px auto;
+            text-align: left;
+        }
+
+        .bloque-disquera h3 {
+            color: #ff0000;
+            text-align: center;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .bloque-disquera ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        .bloque-disquera li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .bloque-disquera strong {
+            color: #ff0000;
+        }
+
+        .campo-formulario {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .campo-formulario label {
+            display: block;
+            color: #ff0000;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .campo-formulario input[type="text"],
+        .campo-formulario input[type="email"],
+        .campo-formulario select,
+        .campo-formulario textarea {
+            width: 100%;
+            padding: 10px;
+            background-color: #000000;
+            color: #ffffff;
+            border: 1px solid #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        .campo-formulario input:focus,
+        .campo-formulario select:focus,
+        .campo-formulario textarea:focus {
+            border-color: #ff0000;
+            outline: none;
+        }
+
+        .boton-enviar {
+            background-color: #ff0000;
+            color: #000000;
+            font-weight: bold;
+            padding: 12px 30px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        .boton-enviar:hover {
+            background-color: #ffffff;
+            color: #ff0000;
+        }
+
+        /* Ajuste para celulares */
+        @media (max-width: 768px) {
+
+            .contenedor-formulario,
+            .bloque-disquera {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Modo Leyenda: Eladio Carrion</h1>
+    </div>
+
+    <div class="navegacion">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biografia.html">Biografia</a></li>
+            <li><a href="discografia.html">Discografia</a></li>
+            <li><a href="videos.html">Video(Galeria)</a></li>
+            <li><a href="eventos.html">Evento</a></li>
+            <li><a href="Mercancia.html">Leyendas Shop</a></li>
+            <li><a href="Detras de camaras.html">Sauce King</a></li>
+            <li><a href="Colaboracione.html">Featurings</a></li>
+            <li><a href="Club de fans.html">Fan Club</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </div>
+
+    <div class="contenido">
+
+        <div class="texto-principal">
+            <h2>Contacto de Prensa y Negocios</h2>
+            <p style="text-align: center;">Información oficial para corporativos, medios de comunicación y agencias de
+                eventos:</p>
+
+            <div class="bloque-disquera">
+                <h3>Contacto Corporativo</h3>
+                <ul>
+                    <li><strong>Disquera Oficial:</strong> Rimas Entertainment LLC</li>
+                    <li><strong>Agencia de Booking / Giras:</strong> Noah Assad / Rimas Talent</li>
+                    <li><strong>Management Principal:</strong> Executive Sauce Music Group</li>
+                    <li><strong>Email de Prensa Directo:</strong> media@rimasmusic.com</li>
+                    <li><strong>Oficinas Centrales:</strong> San Juan, Puerto Rico</li>
+                </ul>
+            </div>
+
+            <br>
+            <hr>
+            <br>
+
+            <h2>1. Formulario de Contrataciones, Shows o Prensa</h2>
+            <p style="text-align: center; color: #ff0000; font-weight: bold;">* Este formulario es de uso exclusivo para
+                promotores de eventos y medios de comunicación:</p>
+
+            <div class="contenedor-formulario">
+                <form action="#" method="post">
+
+                    <div class="campo-formulario">
+                        <label for="empresa">Nombre de la Empresa o Medio:</label>
+                        <input type="text" id="empresa" name="empresa" placeholder="Ej. OCESA / Rolling Stone" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="representante">Nombre del Agente / Promotor:</label>
+                        <input type="text" id="representante" name="representante" placeholder="Ej. Carlos Mendoza"
+                            required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="correo-negocios">Correo Corporativo de Contacto:</label>
+                        <input type="email" id="correo-negocios" name="correo_negocios"
+                            placeholder="negocios@empresa.com" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="tipo-solicitud">Tipo de Evento / Solicitud:</label>
+                        <select id="tipo-solicitud" name="tipo_solicitud">
+                            <option value="show">Contratación para Concierto / Festival</option>
+                            <option value="prensa">Solicitud de Entrevista (Prensa)</option>
+                            <option value="marca">Patrocinio de Marca / Comercial</option>
+                            <option value="privado">Evento Privado / Fiesta Corporativa</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="propuesta">Detalles de la Propuesta (Fecha, Lugar y Presupuesto estimado):</label>
+                        <textarea id="propuesta" name="propuesta" rows="6"
+                            placeholder="Escribe aquí los datos del festival, ciudad, fechas tentativas y condiciones..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="boton-enviar">ENVIAR PROPUESTA FORMAL</button>
+
+                </form>
+            </div>
+
+            <br>
+            <hr>
+            <br>
+
+            <h2>2. Consultas Generales del Fan Club o Tienda</h2>
+            <p style="text-align: center;">Si eres un fanático y tienes dudas sobre tus compras en Leyendas Shop o sobre
+                cómo ingresar a The Sauce, usa este bloque:</p>
+
+            <div class="contenedor-formulario">
+                <form action="#" method="post">
+
+                    <div class="campo-formulario">
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="correo">Correo Electrónico:</label>
+                        <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="asunto">Asunto de tu mensaje:</label>
+                        <select id="asunto" name="asunto">
+                            <option value="general">Consulta General</option>
+                            <option value="tienda">Problema con Leyendas Shop (Compras)</option>
+                            <option value="fanclub">Inscripción al Fan Club</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="mensaje">Escribe tu mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5"
+                            placeholder="Escribe aquí detalladamente lo que necesitas..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="boton-enviar">ENVIAR DUDA GENERAL</button>
+
+                </form>
+            </div>
+
+            <br>
+            <p style="text-align: center; color: #777777; font-size: 13px;">También puedes seguir las redes oficiales
+                del artista en Instagram, Twitter y YouTube.</p>
+
+        </div>
+
+        <br>
+        <hr><br>
+
+        <div class="contenedor-secundario">
+            <h3>Secciones Principales</h3>
+            <div class="menu-secundario">
+                <a href="index.html">Volver al Inicio</a>
+                <a href="biografia.html">Leer Biografía</a>
+                <a href="discografia.html">Ver Discografía</a>
+                <a href="Mercancia.html">Visitar Leyendas Shop</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="header">
+    </div>
+
+    <div class="footer">
+        <p>Página creada para el Fan Club Oficial - 2026</p>
+    </div>
+
+</body>
+
+</html>
